@@ -1,0 +1,82 @@
+
+    .parent-div {
+         height: 100dvh;
+        background-color: #c0d6e8;
+        display: flex;
+        justify-content: center;
+         font-family: arial;
+        align-items: center;
+        align-content: center;
+       
+
+        
+    }
+    .div-1 {
+        background-color: white;
+        width: 250px ;
+        height: 400px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+         border-radius: 10px;
+        
+
+    }
+    .div-3 {
+       width: 214px;
+       display: flex;
+       flex-direction: column;
+       justify-content: center;
+       font-family: arial;
+       font-weight: bold;
+       margin-left: 20px;
+       margin-top: 5px;
+       margin-bottom: -20px;
+      /*  text-align: center; */
+    
+       
+    }
+    .img{
+       border-radius: 10px;
+      width: 220px;
+      margin-top: -30px; 
+      height: 220px;
+      
+
+    }
+    .p-1 {
+      color: black;
+      font-weight: bold;
+      font-size: 15px;
+      margin-bottom: px;
+      text-indent: 10px;
+    }
+    .p-1-1 {
+      color: black;
+      font-weight: bold;
+      font-size: 15px;
+      margin-top: -10px;
+      text-indent: -2px;
+    }
+    .p-2 {
+      color: grey;
+      font-weight: bold;
+      font-size: 12px;
+      margin-top: -4px;
+   
+    }
+    .p-2-2 {
+      color: grey;
+      font-weight: bold;
+      font-size: 12px;
+      margin-top: -10px;
+      text-indent: -3px;
+    }
+      .p-2-3 {
+         color: grey;
+         font-weight: bold;
+         font-size: 12px;
+         margin-top: -10px;
+         text-indent: 60px;
+      }
